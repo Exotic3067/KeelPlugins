@@ -5,6 +5,8 @@ namespace BetterSceneLoader
         DateDescending,
         DateAscending,
         SizeDescending,
-        SizeAscending
+        SizeAscending,
+        NameAscending,
+        NameDescending
     }
 }
