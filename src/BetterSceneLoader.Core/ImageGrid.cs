@@ -355,6 +355,12 @@ namespace BetterSceneLoader
                     case SortBy.SizeDescending:
                         scenefiles = scenefiles.OrderByDescending(x => x.Length).ToList();
                         break;
+                    case SortBy.NameAscending:
+                        scenefiles = scenefiles.OrderBy(x => x.Name, StringComparer.OrdinalIgnoreCase).ToList();
+                        break;
+                    case SortBy.NameDescending:
+                        scenefiles = scenefiles.OrderByDescending(x => x.Name, StringComparer.OrdinalIgnoreCase).ToList();
+                        break;
                 }
 
                 var container = UIUtility.CreatePanel("GridContainer", imagelist.content.transform);
